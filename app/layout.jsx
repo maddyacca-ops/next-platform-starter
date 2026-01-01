@@ -1,6 +1,7 @@
 import '../styles/globals.css';
 import { Footer } from '../components/footer';
 import { Header } from '../components/header';
+import { StickyButtons } from '../components/sticky-buttons';
 
 export const metadata = {
     title: {
@@ -30,6 +31,7 @@ export default function RootLayout({ children }) {
                         <Footer />
                     </div>
                 </div>
+                <StickyButtons />
             </body>
         </html>
     );
