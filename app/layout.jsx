@@ -4,14 +4,21 @@ import { Header } from '../components/header';
 
 export const metadata = {
     title: {
-        template: '%s | Netlify',
-        default: 'Netlify Starter'
+        template: '%s | دليل خدمات التنظيف بالرياض',
+        default: 'خدمات التنظيف في الرياض - دليل شامل'
+    },
+    description: 'دليل معلوماتي شامل عن خدمات التنظيف المتنوعة في مدينة الرياض. تعرف على أنواع خدمات التنظيف المختلفة للمنازل والفلل والمباني.',
+    openGraph: {
+        title: 'خدمات التنظيف في الرياض - دليل شامل',
+        description: 'دليل معلوماتي شامل عن خدمات التنظيف المتنوعة في مدينة الرياض',
+        locale: 'ar_SA',
+        type: 'website'
     }
 };
 
 export default function RootLayout({ children }) {
     return (
-        <html lang="en">
+        <html lang="ar" dir="rtl">
             <head>
                 <link rel="icon" href="/favicon.svg" sizes="any" />
             </head>
